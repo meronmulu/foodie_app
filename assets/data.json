@@ -1,0 +1,50 @@
+[
+    {
+        "placeImage": "assets/images/Photoburger.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+    {
+        "placeImage": "assets/images/pasta.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+    {
+        "placeImage": "assets/images/spaghetti.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+    {
+        "placeImage": "assets/images/Chicken.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+     {
+        "placeImage": "assets/images/Chicken.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+     {
+        "placeImage": "assets/images/Chicken.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+     {
+        "placeImage": "assets/images/Chicken.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    },
+     {
+        "placeImage": "assets/images/Chicken.jpg",
+        "placeName": "The Hawkers",
+        "placeItem": ["Burgers","Chinse","Fast Food","Italian"],
+        "minOrder": 45
+    }
+]
